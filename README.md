@@ -7,9 +7,7 @@ CloudCart is a containerized e-commerce application deployed using Docker and Do
 ---
 ### View Application
 
-```text
-http://13.53.172.109:3001/
-```
+> ⏸️ **Live demo offline** — the AWS EC2 demo server is no longer running. Run it locally with `docker compose up --build`. Then open http://localhost:3001
 ---
 
 ## Tech Stack
